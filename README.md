@@ -1,17 +1,4 @@
-# AICG
-
-Welcome to the AICG repository!
-
-## About
-
-This project is a new repository created to explore and develop AI-related functionality.
-
-## Features
-
-- Coming soon...
-
-## Installation
-
+Hi My namee iis muazcv
 Clone the repository:
 
 ```bash
