@@ -4,8 +4,7 @@ Welcome to the AICG repository!
 
 ## About
 
-This project is a new repository created to explore and develop AI-related functionality.
-
+This project is a new repository created to explore and develop AI-related functio
 ## Features
 
 - Coming soon...
